@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Cata" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/ucsm_verde_medio</item>
+        <item name="colorPrimaryDark">@color/ucsm_verde_oscuro</item>
+        <item name="colorAccent">@color/ucsm_acento</item>
+    </style>
+</resources>

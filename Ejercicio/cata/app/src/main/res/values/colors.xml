@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ucsm_verde_oscuro">#1B5E20</color>
+    <color name="ucsm_verde_medio">#2E7D32</color>
+    <color name="ucsm_verde_claro">#4CAF50</color>
+    <color name="ucsm_verde_suave">#E8F5E9</color>
+    <color name="ucsm_blanco">#FFFFFF</color>
+    <color name="ucsm_texto_oscuro">#1A1A1A</color>
+    <color name="ucsm_texto_gris">#616161</color>
+    <color name="ucsm_acento">#FFD600</color>
+</resources>
